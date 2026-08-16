@@ -19,7 +19,7 @@ The company faced challenges understanding:
 - Cancellation impacts
 - Operational peak periods
  
-This project involved loading data into PostgreSQL, cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
+- This project involved loading data into PostgreSQL, cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
 
 ## Business Objectives
 
@@ -179,9 +179,6 @@ Users can interactively filter results by:
 ## Dashboard Preview
 ![Dashboard Preview](<dashboard overview.png>)
 
-## Dashboard Demo
-<video controls src="dashboard_demo.mp4" title="Dashboard Demo"></video>
-
 ## Live Dashboard
 
 Power BI Dashboard: https://app.powerbi.com/links/x7e9L05zMN?ctid=c95984e8-6a70-4512-a440-1c79bca9cc37&pbi_source=linkShare
@@ -246,6 +243,6 @@ git clone https://github.com/maureenkipkosgei/safari-connect-analytics-project.g
 
 3. Run Scripts in order:
  
-safari_connect_ddel.sql
+safari_connect_ddl.sql
 safari_connect_business_questions.sql
 
