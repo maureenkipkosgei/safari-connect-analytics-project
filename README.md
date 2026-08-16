@@ -245,6 +245,6 @@ git clone https://github.com/maureenkipkosgei/safari-connect-analytics-project.g
 
 3. Run Scripts in order:
  
-safari_connect_ddl.sql
-safari_connect_business_questions.sql
+- safari_connect_ddl.sql
+- safari_connect_business_questions.sql
 
