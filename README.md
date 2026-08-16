@@ -19,7 +19,9 @@ The company faced challenges understanding:
 - Cancellation impacts
 - Operational peak periods
  
-- This project involved loading data into PostgreSQL, cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
+
+
+This project involved loading data into PostgreSQL, cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
 
 ## Business Objectives
 
