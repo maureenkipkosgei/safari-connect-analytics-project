@@ -1,10 +1,14 @@
-# Safari Connect Anlytics Project
+# Safari Connect Analytics Project
 
-Data Cleaning, PostgreSQL Analysis, and PowerBI Dashboard Development for a Kenyan Bus and Matatu Booking Platform
+Data Cleaning, PostgreSQL Analysis, and Power BI Dashboard Development for a Kenyan Bus and Matatu Booking Platform
+
+## Quick Access
+**Power BI Live Dashboard** - https://app.powerbi.com/links/x7e9L05zMN?ctid=c95984e8-6a70-4512-a440-1c79bca9cc37&pbi_source=linkShare
+
 
 ## Project Overview 
 
-Safari Connect is a Nairobi-based bus and matatu booking comapny that stores booking information from passengers, routes, drivers and payments.
+Safari Connect is a Nairobi-based bus and matatu booking company that stores booking information from passengers, routes, drivers and payments.
 
 The company faced challenges understanding:
  
@@ -15,7 +19,7 @@ The company faced challenges understanding:
 - Cancellation impacts
 - Operational peak periods
  
-This project involved loading data into PostgreSQL,cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
+This project involved loading data into PostgreSQL, cleaning messy booking data,  performing business analysis using SQL, and building an executive Power BI dashboard.
 
 ## Business Objectives
 
@@ -24,7 +28,7 @@ The analysis was answer six key business questions:
 1. Which routes generate the highest revenue and are most popular?
 2. Which drivers perform best?
 3. How does revenue trend over time?
-4. Where do passengers come froma dn what seat class do they prefer?
+4. Where do passengers come from and what seat class do they prefer?
 5. What is the impact of cancellations?
 6. What operational patterns exist by day and time?
 
